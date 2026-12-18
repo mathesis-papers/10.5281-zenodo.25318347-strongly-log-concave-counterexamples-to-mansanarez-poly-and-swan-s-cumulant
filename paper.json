@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 84150,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e8cb7af2b491fc6862382648299470aa4b6f014aa255a021f1b5c916f5b408d4",
+      "sha256": "e8cb7af2b491fc6862382648299470aa4b6f014aa255a021f1b5c916f5b408d4"
+    },
+    "source": {
+      "bytes": 10689,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "f871fb3422024ca330219b4421ee08e49f050a4a524f162e134435a21f6c3eeb",
+      "sha256": "f871fb3422024ca330219b4421ee08e49f050a4a524f162e134435a21f6c3eeb"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The nonvanishing assertion in Mansanarez, Poly and Swan's Derivatives of entropy and the MMSE conjecture (arXiv:2311.04831v2, Remark 3.31, p. 24) fails for symmetric, strongly log-concave analytic densities with a_10=0 and a_6,a_8<0. A quartic equation gives this cancellation for a three-point law. Gaussian smoothing and variance normalization preserve these relations. We compute the exact least log-curvature of the smoothed density and give the sharp threshold for strong log-concavity in this family.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25318347",
+    "current_version": 2,
+    "doi": "10.5281/zenodo.25318348",
+    "kind": "note",
+    "lean_source": {
+      "revision": "c35f999daa56e6d527be3590ec97a75239f0d052",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c35f999daa56e6d527be3590ec97a75239f0d052/D5/S3/Analytic/MomentMinors/MansanarezPolySwanCumulantNonvanishingRefutation.lean#L721"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 84150,
+      "sha256": "e8cb7af2b491fc6862382648299470aa4b6f014aa255a021f1b5c916f5b408d4",
+      "url": "/api/v1/collected-papers/mps-cumulant-coefficient-nonvanishing/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T18:28:18.630530719Z",
+    "record": "mps-cumulant-coefficient-nonvanishing",
+    "repository_name": "10.5281-zenodo.25318347-strongly-log-concave-counterexamples-to-mansanarez-poly-and-swan-s-cumulant",
+    "source": {
+      "bytes": 10689,
+      "sha256": "f871fb3422024ca330219b4421ee08e49f050a4a524f162e134435a21f6c3eeb",
+      "url": "/api/v1/collected-papers/mps-cumulant-coefficient-nonvanishing/files/source?version=2"
+    },
+    "title": "Strongly log-concave counterexamples to Mansanarez, Poly and Swan's cumulant nonvanishing assertion",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T18:28:18.630530719Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "mps-cumulant-coefficient-nonvanishing"
+  }
+}

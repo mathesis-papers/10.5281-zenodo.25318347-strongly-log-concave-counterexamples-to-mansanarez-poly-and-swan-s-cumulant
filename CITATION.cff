@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Strongly log-concave counterexamples to Mansanarez, Poly and Swan's cumulant nonvanishing assertion"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-17"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/mps-cumulant-coefficient-nonvanishing?version=2"
+doi: "10.5281/zenodo.25318348"
+license: "CC-BY-4.0"

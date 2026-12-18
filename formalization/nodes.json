@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mps-cumulant-coefficient-nonvanishing:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c35f999daa56e6d527be3590ec97a75239f0d052",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c35f999daa56e6d527be3590ec97a75239f0d052/D5/S3/Analytic/MomentMinors/MansanarezPolySwanCumulantNonvanishingRefutation.lean#L721"
+      },
+      "lineage": "collected:mps-cumulant-coefficient-nonvanishing:s1",
+      "macros": {
+        "\\A": "\\mathcal A_{#1}",
+        "\\K": "K"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mps-cumulant-coefficient-nonvanishing",
+      "scope": "in_scope",
+      "statement": "There exists $p\\in(1/100,1/20)$ with $Q(p)=0$.\nFor every such $p$, the law $\\mu_p$ is SMD and\n\\[\n \\K_2(X_p)>0,\\quad \\K_4(X_p)>0,\\quad \\K_6(X_p)>0,\n \\quad \\K_8(X_p)<0,\n\\]\nwhereas\n\\[\n \\A6(X_p)<0,\\qquad \\A8(X_p)<0,\\qquad \\A{10}(X_p)=0.\n\\]\nThus the assertion in Remark~3.31 is false even for a nondegenerate\nthree-point law whose earlier coefficients in \\eqref{eq:star} are nonzero.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly log-concave counterexamples to Mansanarez, Poly and Swan's cumulant nonvanishing assertion",
+      "toolchain": null,
+      "version": 2,
+      "work": "mps-cumulant-coefficient-nonvanishing"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mps-cumulant-coefficient-nonvanishing:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c35f999daa56e6d527be3590ec97a75239f0d052",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c35f999daa56e6d527be3590ec97a75239f0d052/D5/S3/Analytic/MomentMinors/MansanarezPolySwanCumulantNonvanishingRefutation.lean#L721"
+      },
+      "lineage": "collected:mps-cumulant-coefficient-nonvanishing:s2",
+      "macros": {
+        "\\A": "\\mathcal A_{#1}",
+        "\\K": "K"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mps-cumulant-coefficient-nonvanishing",
+      "scope": "in_scope",
+      "statement": "Fix $p$ as in Theorem~\\ref{thm:main}, let $Z$ be an independent standard\nGaussian, and let $\\sigma>0$. Then\n\\[\n Y_\\sigma=\\frac{X_p+\\sigma Z}{\\sqrt{p+\\sigma^2}}\n\\]\nis SMD, has variance one and has a strictly positive real analytic density.\nIt is non-Gaussian and satisfies\n$\\A6(Y_\\sigma)<0$, $\\A8(Y_\\sigma)<0$ and $\\A{10}(Y_\\sigma)=0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly log-concave counterexamples to Mansanarez, Poly and Swan's cumulant nonvanishing assertion",
+      "toolchain": null,
+      "version": 2,
+      "work": "mps-cumulant-coefficient-nonvanishing"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mps-cumulant-coefficient-nonvanishing:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c35f999daa56e6d527be3590ec97a75239f0d052",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c35f999daa56e6d527be3590ec97a75239f0d052/D5/S3/Analytic/MomentMinors/MansanarezPolySwanCumulantNonvanishingRefutation.lean#L721"
+      },
+      "lineage": "collected:mps-cumulant-coefficient-nonvanishing:s3",
+      "macros": {
+        "\\A": "\\mathcal A_{#1}",
+        "\\K": "K"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mps-cumulant-coefficient-nonvanishing",
+      "scope": "in_scope",
+      "statement": "Let $0<p<1/20$. For the law of $(X_p+\\sigma Z)/\\sqrt{p+\\sigma^2}$,\nwith $Z$ standard Gaussian independent of $X_p$, put $s=\\sigma^2>0$ and\n$r=\\frac{p}{1-p}e^{-1/(2s)}$. Its least log-curvature is\n\\begin{equation}\n (p+s)\\left(\\frac1s-\\frac{1}{4s^2(1-r^2)}\\right).\n\\end{equation}\nThere is a unique $s_*(p)\\in(1/4,361/1440)$ such that\n$4s_*(p)(1-r^2)=1$, with $r$ evaluated at $s_*(p)$.\nThe density is log-concave exactly for $s\\ge s_*(p)$ and strongly\nlog-concave exactly for $s>s_*(p)$. In particular, with $p$ as in\nTheorem~\\ref{thm:main} and $s\\ge 361/1440$, the cancellation in\nCorollary~\\ref{cor:smooth} occurs in a strongly log-concave density.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Strongly log-concave counterexamples to Mansanarez, Poly and Swan's cumulant nonvanishing assertion",
+      "toolchain": null,
+      "version": 2,
+      "work": "mps-cumulant-coefficient-nonvanishing"
+    }
+  ]
+}
